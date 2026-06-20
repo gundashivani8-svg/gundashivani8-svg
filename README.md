@@ -1,5 +1,5 @@
 # 💫 About Me:
-b.tech, computer science <br>aspiring software engineer <br>skilld in java, c++, data structures, algorithms,full stack,sql<br>currently building a project of digital library managment <br>always learning,exploring,growing in the feild of software engineering and development <br>
+B.Tech, Computer Science And Technology <br>Aspiring Software Engineer <br>Skilld In Java, C++, Data Structures,Algorithms,Full Stack,Sql<br>Currently Building a Project On Digital Library Managment <br>always LearningEexploring,Growing In The Feild Of Software Engineering And Development <br>
 
 
 ## 🌐 Socials:
